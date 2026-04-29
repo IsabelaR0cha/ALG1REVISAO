@@ -1,0 +1,53 @@
+// MATRIZES
+
+identidade: imprime 1 quando i == j
+
+transposta: inverter i com j no for do printf
+
+tirar espaço da ultima coluna: i == tamanho - 1. Ou define o primeiro número no for do i com printf("%d") e no j (" %d") ou faz esse if com o primeiro ("%d") e o segundo ("%d ")
+
+diagonal secundária: i + j == tamanho - 1
+
+
+
+
+// BIBLIOTECA CTYPE
+
+toupper, tolower (transformar em maíusculo e minúsculo)
+
+isupper, islower (verificar se é maíusculo e minúsculo)
+
+isdigit: é digito
+
+isalpha: é letra
+
+
+// EOF e NULL
+
+só acaba com ctrl + C
+fica no while(.... != EOF)
+fica no while(.... != NULL) - com strings
+
+
+// BITWISE
+
+& AND AS DUAS TEM QUE SER 1 PARA RESULTAR 1
+^ XOR SO UMA TEM QUE SER 1 PARA RESULTAR 1
+| OR UMA OU AS DUAS PRECISAM SER 1 PARA RESULTAR 1
+<< DOBRO - AVANÇA ESQUERDA
+>> DIVIDE POR 2 - AVANÇA ESQUERDA
+
+
+// STRINGS
+
+contar qnts caracteres: strlen
+comparar duas strings: strcmp
+ler string: fgets
+unir strings: strcat(frase, palavra)
+
+
+// CIFRA
+
+rodar o alfabeto: cifra = cifra % 26
+
+

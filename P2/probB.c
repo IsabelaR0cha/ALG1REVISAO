@@ -1,0 +1,23 @@
+// Quantas vezes a letra 'a' aparece na frase
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <ctype.h>
+#include <string.h>
+
+int main(){
+    char frase[305];
+    int contador = 0;
+
+    fgets(frase, 305, stdin);
+
+    for(int i = 0; i < strlen(frase); i++){
+        if(frase[i] == 'a'){
+            contador ++;
+        }
+    }
+
+    printf("%d\n", contador);
+
+    return 0;
+}
